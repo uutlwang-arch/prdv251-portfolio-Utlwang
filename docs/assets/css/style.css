@@ -85,5 +85,16 @@ button {
 button:hover {
   background: #457b9d;
 }
+ul {
+  max-width: 500px;
+  margin: 0 auto ;
+  text-align: left;
+  padding-left: 20px;
+}
+li {
+  text-align: left;
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
 
 
