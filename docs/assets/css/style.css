@@ -35,12 +35,12 @@ p {
   margin-bottom: 1rem;
 }
 header, footer {
-  text-align: center;
+  text-align: left;
   padding: 1rem 0;
 }
 
 main {
-  max-width: 800px;
+  max-width: 500px;
   margin: 0 auto;
 }
 
